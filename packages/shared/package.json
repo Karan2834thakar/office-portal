@@ -1,0 +1,10 @@
+{
+  "name": "@office-portal/shared",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "build": "echo \"No build step for shared\""
+  }
+}

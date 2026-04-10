@@ -1,0 +1,26 @@
+{
+  "name": "office-portal",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm-run-all -p dev:backend dev:frontend",
+    "dev:backend": "npm --workspace @office-portal/backend run dev",
+    "dev:frontend": "npm --workspace @office-portal/frontend run dev",
+    "build": "npm-run-all build:shared build:backend build:frontend",
+    "build:shared": "npm --workspace @office-portal/shared run build",
+    "build:backend": "npm --workspace @office-portal/backend run build",
+    "build:frontend": "npm --workspace @office-portal/frontend run build",
+    "lint": "npm-run-all lint:*",
+    "lint:backend": "npm --workspace @office-portal/backend run lint",
+    "lint:frontend": "npm --workspace @office-portal/frontend run lint",
+    "smoke": "npm --workspace @office-portal/backend run smoke",
+    "supabase:migrate": "npm --workspace @office-portal/backend run supabase:migrate"
+  },
+  "devDependencies": {
+    "npm-run-all": "^4.1.5"
+  }
+}
